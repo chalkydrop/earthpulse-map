@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EarthPulse – Interactive Climate Map</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌍 EarthPulse</h1>
+  <nav>
+    <a href="#">Explore</a>
+    <a href="#">Data</a>
+    <a href="#">Solutions</a>
+    <a href="#">About</a>
+  </nav>
+</header>
+
+<div id="map"></div>
+
+<!-- Climate Data Panel -->
+<div id="dataPanel">
+  <h2 id="panelState">Select a region</h2>
+
+  <div class="panel-section">
+    <h3>🌡️ Warming Rate</h3>
+    <p id="panelTemp">—</p>
+  </div>
+
+  <div class="panel-section">
+    <h3>🏙️ Daily Life Causes</h3>
+    <ul id="panelCauses"></ul>
+  </div>
+
+  <div class="panel-section">
+    <h3>🌱 Suggested Solutions</h3>
+    <ul id="panelSolutions"></ul>
+  </div>
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
